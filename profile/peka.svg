@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 586 152" role="img" aria-label="Peka">
+  <style>@media (prefers-color-scheme: dark) { g { fill: #fff3dc } }</style>
+  <g fill="#292722" fill-rule="evenodd">
+    <path fill="#d84c0d" d="M0 0H120Q150 0 150 30V78Q150 108 120 108H48V152H0ZM48 33V73H107V33Z"/>
+    <path d="M182 30H266Q294 30 294 58V105H201V119H294V152H182Q156 152 156 126V57Q156 30 182 30ZM201 59V75H248V59Z"/>
+    <path d="M301 0H347V78L387 30H442L396 89L444 152H387L347 103V152H301Z"/>
+    <path d="M448 30H558Q586 30 586 58V152H472Q445 152 445 126V101Q445 74 472 74H536V61H448ZM491 102V119H536V102Z"/>
+  </g>
+</svg>
